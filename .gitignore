@@ -1,0 +1,48 @@
+# clip-bot/.gitignore
+# Don't commit secrets, generated files, or large binaries
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp + downloads
+temp/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.vtt
+
+# Credentials
+credentials/
+*.json.encrypted
+client_secrets.json
+youtube_token.json
+
+# Logs
+logs/
+*.log
+
+# Queue data (will be regenerated)
+queue_data/
+metrics.jsonl
+
+# Whisper model cache (downloaded on first run)
+models/
+*.bin
+
+# Personal config (use config.example.json as template)
+config.json
+opencode.json
+
+# Runtime databases & generated data
+metrics.db
+seo_history.json
+bot_output.log
+
+# OS junk
+.DS_Store
+Thumbs.db

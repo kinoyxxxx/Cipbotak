@@ -1,0 +1,29 @@
+# clip-bot/requirements.txt
+# Python dependencies for auto-clipping bot
+
+faster-whisper>=1.0.0
+yt-dlp>=2024.1.0
+python-telegram-bot>=20.7
+openai>=1.0.0
+python-dotenv>=1.0.0
+schedule>=1.2.0
+requests>=2.31.0
+
+# ClipViral System (ML + Dashboard)
+scikit-learn>=1.3.0
+numpy>=1.24.0
+joblib>=1.3.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Thumbnail System (Face Detection + Text Overlay)
+opencv-python>=4.8.0
+
+# Optional: YouTube upload (fill after OAuth setup)
+# google-api-python-client>=2.100.0
+# google-auth>=2.23.0
+# google-auth-oauthlib>=1.1.0
+
+# Optional: Facebook upload (fill after API setup)
+# facebook-business-sdk>=20.0.0
